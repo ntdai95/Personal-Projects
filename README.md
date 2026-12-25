@@ -4,7 +4,7 @@ Seven projects I built to learn, most of them small desktop games in Python. Bel
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [Belay](Belay) | A Slack-style chat app with accounts, channels, threaded replies, per-channel unread counts and links to a specific message | Flask, SQLite, JavaScript |
+| [Belay](Belay) | A chat app in the style of Slack, with accounts, channels, threaded replies, unread counts for each channel and links to a specific message | Flask, SQLite, JavaScript |
 | [Note Share](Note%20Share) | A desktop app for sharing notes over sockets, with accounts, tagged uploads, topic requests and text to speech. Uploads are compressed with a Huffman coder written in Java | Python, Tkinter, sockets, SQLite, Java |
 | [Sudoku](Sudoku) | Pulls puzzles at four difficulty levels from websudoku.com and solves any puzzle you type in by backtracking | Python, Pygame, Beautiful Soup |
 | [Battleship Game](Battleship%20Game) | Battleship against the computer on a 10 by 10 grid with five ship types | Python, Pygame |
