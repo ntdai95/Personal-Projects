@@ -1,8 +1,8 @@
 # Belay Real-Time Chat Application
 
-Belay is a Slack-style chat application, completed for Web Development (MPCS 52553) at the University of Chicago. The server is Flask over SQLite and the front
+Belay is a chat application in the style of Slack, completed for Web Development (MPCS 52553) at the University of Chicago. The server is Flask over SQLite and the front
 end is plain JavaScript with no framework. It supports accounts with hashed passwords,
-channels, threaded replies, per-channel unread counts, and links that take you to the
+channels, threaded replies, unread counts for each channel, and links that take you to the
 exact message you were sent after you log in.
 
 ## Demo
@@ -11,7 +11,7 @@ Every screenshot below is the running application in a browser at `127.0.0.1:500
 
 ### Signing in
 
-Accounts are stored with a bcrypt hash and a server-issued key. The key goes in
+Accounts are stored with a bcrypt hash and a key issued by the server. The key goes in
 `localStorage` and travels in the `Authorization` header on every later request.
 
 ![Login and signup](docs/01-login.png)
